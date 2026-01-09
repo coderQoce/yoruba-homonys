@@ -1,0 +1,3054 @@
+
+[
+  {
+    "word": "ire",
+    "homonyms": [
+      {
+        "meaning": "goodness, blessing",
+        "tone_marks": "iré",
+        "example": "Iré l'ọba ń wá - The king seeks goodness",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "to reject, to refuse",
+        "tone_marks": "irẹ̀",
+        "example": "Ó irẹ̀ si i - He refused it",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "to spin (cotton)",
+        "tone_marks": "ìrẹ",
+        "example": "Ó ń rẹ owu - She is spinning cotton",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "oko",
+    "homonyms": [
+      {
+        "meaning": "husband",
+        "tone_marks": "ọkọ",
+        "example": "Ọkọ mi dára - My husband is handsome",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "farm",
+        "tone_marks": "oko",
+        "example": "Mo lọ sí oko - I went to the farm",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "vehicle",
+        "tone_marks": "ọkọ̀",
+        "example": "Ọkọ̀ náà kúrò - The vehicle left",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "spear",
+        "tone_marks": "òkò",
+        "example": "Ó gbé òkò - He carried a spear",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "owo",
+    "homonyms": [
+      {
+        "meaning": "money",
+        "tone_marks": "owó",
+        "example": "Owó pọ̀ - There's plenty of money",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "hand",
+        "tone_marks": "ọwọ́",
+        "example": "Ọwọ́ rẹ̀ dídùn - His hand is painful",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "to be soft/tender",
+        "tone_marks": "òwò",
+        "example": "Igi náà òwò - The wood is soft",
+        "part_of_speech": "adjective"
+      }
+    ]
+  },
+  {
+    "word": "dun",
+    "homonyms": [
+      {
+        "meaning": "sound",
+        "tone_marks": "dún",
+        "example": "Ohun dún - The sound is pleasant",
+        "part_of_speech": "noun/verb"
+      },
+      {
+        "meaning": "sweet",
+        "tone_marks": "dùn",
+        "example": "Ounje náà dùn - The food is sweet",
+        "part_of_speech": "adjective"
+      }
+    ]
+  },
+  {
+    "word": "mi",
+    "homonyms": [
+      {
+        "meaning": "breathe",
+        "tone_marks": "mí",
+        "example": "Mi í mí - I am breathing",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "shake",
+        "tone_marks": "mì",
+        "example": "Mì mi - Shake me",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "oba",
+    "homonyms": [
+      {
+        "meaning": "king",
+        "tone_marks": "ọba",
+        "example": "Ọba wa l'ọwọ́ Ọlọ́run - Our king is in God's hands",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of Sango's wife",
+        "tone_marks": "ọbà",
+        "example": "Ọbà ni aya Ṣango - Ọbà is Ṣango's wife",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "agbe",
+    "homonyms": [
+      {
+        "meaning": "farmer",
+        "tone_marks": "àgbẹ̀",
+        "example": "Àgbẹ̀ ń tọ́ ogbà - The farmer is weeding the farm",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of person",
+        "tone_marks": "agbẹ́",
+        "example": "Agbẹ́ dára - Agbẹ́ is beautiful",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "gourd",
+        "tone_marks": "agbè",
+        "example": "Agbè tóbi - The gourd is big",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "begging",
+        "tone_marks": "agbe",
+        "example": "Agbe kò dára - Begging is not good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of lineage",
+        "tone_marks": "àgbé",
+        "example": "Àgbé ni idílẹ̀ wọn - Àgbé is their lineage",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "obo",
+    "homonyms": [
+      {
+        "meaning": "name of tree",
+        "tone_marks": "ọ̀bọ̀",
+        "example": "Ọ̀bọ̀ ní igi náà ń jẹ́ - The tree is called ọ̀bọ̀",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "monkey",
+        "tone_marks": "ọ̀bọ",
+        "example": "Ọ̀bọ ń sá l'órí igi - The monkey is running on the tree",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "abo",
+    "homonyms": [
+      {
+        "meaning": "plate",
+        "tone_marks": "abọ́",
+        "example": "Abọ́ náà fọ́ - The plate broke",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "welcome",
+        "tone_marks": "abọ̀",
+        "example": "Abọ̀ o - Welcome",
+        "part_of_speech": "interjection"
+      }
+    ]
+  },
+  {
+    "word": "sun",
+    "homonyms": [
+      {
+        "meaning": "sleep",
+        "tone_marks": "sùn",
+        "example": "Mo fẹ́ sùn - I want to sleep",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "move",
+        "tone_marks": "sún",
+        "example": "Sún sí ọ̀tún - Move to the right",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "increase",
+        "tone_marks": "sun",
+        "example": "Ounje náà sun - The food increased",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "ero",
+    "homonyms": [
+      {
+        "meaning": "machine",
+        "tone_marks": "ẹ̀rọ",
+        "example": "Ẹ̀rọ náà dára - The machine is good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "ease",
+        "tone_marks": "ẹ̀rọ̀",
+        "example": "Ó ń ṣe pẹ̀lú ẹ̀rọ̀ - He's doing it with ease",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "sokoto",
+    "homonyms": [
+      {
+        "meaning": "trousers",
+        "tone_marks": "ṣòkòtò",
+        "example": "Ṣòkòtò mi tóbi - My trousers are big",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of a town",
+        "tone_marks": "sókótó",
+        "example": "Sókótó ló wà - It is in Sokoto",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ebi",
+    "homonyms": [
+      {
+        "meaning": "family",
+        "tone_marks": "ẹbí",
+        "example": "Ẹbí mi pọ̀ - My family is large",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "fault",
+        "tone_marks": "ẹ̀bi",
+        "example": "Kò sí ẹ̀bi rẹ̀ - It's not your fault",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ibi",
+    "homonyms": [
+      {
+        "meaning": "lineage",
+        "tone_marks": "ìbí",
+        "example": "Ìbí rere - Good lineage",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "here",
+        "tone_marks": "ibí",
+        "example": "Wá ibí - Come here",
+        "part_of_speech": "adverb"
+      },
+      {
+        "meaning": "placenta",
+        "tone_marks": "ibi",
+        "example": "Ibi ọmọ - Baby's placenta",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "bad",
+        "tone_marks": "ibi",
+        "example": "Ohun ibi - Bad thing",
+        "part_of_speech": "adjective"
+      }
+    ]
+  },
+  {
+    "word": "eja",
+    "homonyms": [
+      {
+        "meaning": "doubt",
+        "tone_marks": "ẹ̀já",
+        "example": "Kò sí ẹ̀já - There's no doubt",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "fish",
+        "tone_marks": "ẹja",
+        "example": "Mo ra ẹja - I bought fish",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "asa",
+    "homonyms": [
+      {
+        "meaning": "culture",
+        "tone_marks": "àṣà",
+        "example": "Àṣà Yorùbá dára - Yoruba culture is good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "lark",
+        "tone_marks": "àṣá",
+        "example": "Àṣá ń fò - The lark is flying",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of a place",
+        "tone_marks": "aṣà",
+        "example": "Aṣà ló wà - It is in Aṣà",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "irun",
+    "homonyms": [
+      {
+        "meaning": "hair",
+        "tone_marks": "irun",
+        "example": "Irun rẹ̀ gígùn - Her hair is long",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "prayer done by Muslim",
+        "tone_marks": "ìrun",
+        "example": "Ìrun àná - Yesterday's prayer",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "odi",
+    "homonyms": [
+      {
+        "meaning": "Ifá corpus",
+        "tone_marks": "òdí",
+        "example": "Òdí Méjì - Ifá corpus",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "dumb",
+        "tone_marks": "odi",
+        "example": "Ó di odi - He became dumb",
+        "part_of_speech": "adjective"
+      },
+      {
+        "meaning": "Arẹ̀ṣà lineage",
+        "tone_marks": "òdí",
+        "example": "Òdí ni idílẹ̀ wọn - Òdí is their lineage",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ope",
+    "homonyms": [
+      {
+        "meaning": "thank",
+        "tone_marks": "ọpẹ́",
+        "example": "Mo dúpẹ́ - I give thanks",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "palm tree",
+        "tone_marks": "ọ̀pẹ́",
+        "example": "Ọ̀pẹ́ gígùn - Tall palm tree",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "unmoving object",
+        "tone_marks": "ọ̀pẹ́",
+        "example": "Ohun ọ̀pẹ́ - Stationary object",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "agbon",
+    "homonyms": [
+      {
+        "meaning": "wasp",
+        "tone_marks": "agbọ́n",
+        "example": "Agbọ́n pa á - The wasp stung him",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "coconut",
+        "tone_marks": "àgbọn",
+        "example": "Àgbọn tóbi - The coconut is big",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "chin",
+        "tone_marks": "àgbọ̀n",
+        "example": "Àgbọ̀n rẹ̀ dídùn - His chin is painful",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "basket",
+        "tone_marks": "agbọ̀n",
+        "example": "Agbọ̀n epo - Oil basket",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ogbon",
+    "homonyms": [
+      {
+        "meaning": "wisdom",
+        "tone_marks": "ọgbọ́n",
+        "example": "Ọgbọ́n pọ̀ sí i - He has much wisdom",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "thirty",
+        "tone_marks": "ọgbọ́n",
+        "example": "Ọgbọ́n ni iye rẹ̀ - It is thirty in number",
+        "part_of_speech": "numeral"
+      }
+    ]
+  },
+  {
+    "word": "iru",
+    "homonyms": [
+      {
+        "meaning": "locust beans",
+        "tone_marks": "irú",
+        "example": "Mo fẹ́ irú - I want locust beans",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "tail",
+        "tone_marks": "ìrù",
+        "example": "Ìrù ẹja - Fish tail",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ere",
+    "homonyms": [
+      {
+        "meaning": "play",
+        "tone_marks": "eré",
+        "example": "Mo fẹ́ eré - I want to play",
+        "part_of_speech": "noun/verb"
+      },
+      {
+        "meaning": "gain",
+        "tone_marks": "èrè",
+        "example": "Èrè pọ̀ - There's much gain",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "statue",
+        "tone_marks": "ère",
+        "example": "Ère Ọbàtálá - Ọbàtálá statue",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ojo",
+    "homonyms": [
+      {
+        "meaning": "name of a person",
+        "tone_marks": "òjó",
+        "example": "Òjó dára - Òjó is good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "rain",
+        "tone_marks": "òjó",
+        "example": "Òjó ń rọ̀ - Rain is falling",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "coward",
+        "tone_marks": "ojo",
+        "example": "Ojo ni - He is a coward",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "esi",
+    "homonyms": [
+      {
+        "meaning": "response",
+        "tone_marks": "èsì",
+        "example": "Èsì rẹ̀ dára - Your response is good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "wild pig",
+        "tone_marks": "èsì",
+        "example": "Èsì ń gbóná - The wild pig is angry",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "olu",
+    "homonyms": [
+      {
+        "meaning": "mushroom",
+        "tone_marks": "olú",
+        "example": "Olú dára sílẹ̀ - Mushroom grows well",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of a person",
+        "tone_marks": "olú",
+        "example": "Olú wà - Olú is present",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "instrument used to press clothes in olden days",
+        "tone_marks": "òlù",
+        "example": "Òlù asọ - Clothes press",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "oluko",
+    "homonyms": [
+      {
+        "meaning": "teacher",
+        "tone_marks": "olùkọ́",
+        "example": "Olùkọ́ mi dára - My teacher is good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "someone who writes",
+        "tone_marks": "olùkọ",
+        "example": "Olùkọ ìwé - Writer",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "activist",
+        "tone_marks": "olùkọ̀",
+        "example": "Olùkọ̀ òṣèlú - Political activist",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "oye",
+    "homonyms": [
+      {
+        "meaning": "insight",
+        "tone_marks": "òye",
+        "example": "Òye pọ̀ sí i - He has much insight",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "title",
+        "tone_marks": "oyè",
+        "example": "Oyè gíga - High title",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "eje",
+    "homonyms": [
+      {
+        "meaning": "blood",
+        "tone_marks": "ẹ̀jẹ̀",
+        "example": "Ẹ̀jẹ̀ ń sàn - Blood is flowing",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "promise",
+        "tone_marks": "ẹ̀jẹ́",
+        "example": "Ẹ̀jẹ́ rẹ̀ dájú - Your promise is certain",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "je",
+    "homonyms": [
+      {
+        "meaning": "eat",
+        "tone_marks": "jẹ",
+        "example": "Jẹun - Eat food",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "become something",
+        "tone_marks": "jẹ́",
+        "example": "Ó jẹ́ olórí - He became the head",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "esin",
+    "homonyms": [
+      {
+        "meaning": "horse",
+        "tone_marks": "ẹṣin",
+        "example": "Ẹṣin ń sáré - The horse is running",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "embarrassment",
+        "tone_marks": "ẹ̀sín",
+        "example": "Ẹ̀sín pọ̀ sí i - He is very embarrassed",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "religion",
+        "tone_marks": "ẹ̀ṣìn",
+        "example": "Ẹ̀ṣìn tuntun - New religion",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ato",
+    "homonyms": [
+      {
+        "meaning": "sperm",
+        "tone_marks": "àtọ̀",
+        "example": "Àtọ̀ okunrin - Male sperm",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "mini calabash",
+        "tone_marks": "atọ́",
+        "example": "Atọ́ kéré - Small calabash",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ese",
+    "homonyms": [
+      {
+        "meaning": "sin",
+        "tone_marks": "ẹ̀ṣẹ̀",
+        "example": "Ẹ̀ṣẹ̀ kò dára - Sin is not good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "leg",
+        "tone_marks": "ẹsẹ̀",
+        "example": "Ẹsẹ̀ mi dídùn - My leg is painful",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "igbin",
+    "homonyms": [
+      {
+        "meaning": "snail",
+        "tone_marks": "ìgbín",
+        "example": "Ìgbín ń rìn - The snail is crawling",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "Obatala's drum",
+        "tone_marks": "igbìn",
+        "example": "Igbìn Ọbàtálá - Obatala's drum",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "mu",
+    "homonyms": [
+      {
+        "meaning": "drink",
+        "tone_marks": "mu",
+        "example": "Mu omi - Drink water",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "pick",
+        "tone_marks": "mú",
+        "example": "Mú epo - Pick palm oil",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "ye",
+    "homonyms": [
+      {
+        "meaning": "understand",
+        "tone_marks": "yé",
+        "example": "Mo yé e - I understand it",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "survive",
+        "tone_marks": "yè",
+        "example": "Ó yè láyà - He survived the hardship",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "ha",
+    "homonyms": [
+      {
+        "meaning": "distribute",
+        "tone_marks": "há",
+        "example": "Há owó - Distribute money",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "peel",
+        "tone_marks": "ha",
+        "example": "Ha ògèdè - Peel banana",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "ran",
+    "homonyms": [
+      {
+        "meaning": "send errand",
+        "tone_marks": "rán",
+        "example": "Rán an lọ - Send him",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "help",
+        "tone_marks": "ràn",
+        "example": "Ràn mí lọ́wọ́ - Help me",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "sew",
+        "tone_marks": "rán",
+        "example": "Rán aṣọ - Sew clothes",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "du",
+    "homonyms": [
+      {
+        "meaning": "to contest for position",
+        "tone_marks": "dù",
+        "example": "Dù ipò - Contest for position",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "slaughter",
+        "tone_marks": "dú",
+        "example": "Dú ẹran - Slaughter animal",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "re",
+    "homonyms": [
+      {
+        "meaning": "tire",
+        "tone_marks": "rẹ̀",
+        "example": "Ó rẹ̀ mí - It tired me",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "to dye something",
+        "tone_marks": "rẹ",
+        "example": "Rẹ aṣọ - Dye clothes",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "cut",
+        "tone_marks": "rẹ́",
+        "example": "Rẹ́ igi - Cut wood",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "ikun",
+    "homonyms": [
+      {
+        "meaning": "squirrel",
+        "tone_marks": "ikùn",
+        "example": "Ikùn ń sá - The squirrel is running",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "belly",
+        "tone_marks": "ikùn",
+        "example": "Ikun mi dídùn - My belly is painful",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "mucus",
+        "tone_marks": "ikun",
+        "example": "Ikun imú - Nasal mucus",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "bo",
+    "homonyms": [
+      {
+        "meaning": "arrive",
+        "tone_marks": "bọ̀",
+        "example": "Ó bọ̀ - He arrived",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "feed",
+        "tone_marks": "bọ́",
+        "example": "Bọ́ ọmọ - Feed the child",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "worship",
+        "tone_marks": "bọ̀",
+        "example": "Bọ̀ ọlọ́run - Worship God",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "irin",
+    "homonyms": [
+      {
+        "meaning": "iron",
+        "tone_marks": "irin",
+        "example": "Irin didẹ - Strong iron",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "walking",
+        "tone_marks": "ìrìn",
+        "example": "Ìrìn ajò - Journey walking",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "iya",
+    "homonyms": [
+      {
+        "meaning": "mother",
+        "tone_marks": "ìyá",
+        "example": "Ìyá mi dára - My mother is good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "beating",
+        "tone_marks": "ìyà",
+        "example": "Ìyà kò dára - Beating is not good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of leaf",
+        "tone_marks": "ìyá",
+        "example": "Ìyá ewé - Name of a leaf",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "eru",
+    "homonyms": [
+      {
+        "meaning": "fear",
+        "tone_marks": "ẹ̀rù",
+        "example": "Ẹ̀rù ń bẹ̀ mí - Fear is upon me",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "slave",
+        "tone_marks": "ẹrú",
+        "example": "Ẹrú tóbi - Big slave",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "luggage",
+        "tone_marks": "ẹrù",
+        "example": "Ẹrù mi pọ̀ - My luggage is plenty",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "eda",
+    "homonyms": [
+      {
+        "meaning": "duplicate of something",
+        "tone_marks": "ẹ̀dà",
+        "example": "Ẹ̀dà aṣọ - Duplicate clothes",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "human being",
+        "tone_marks": "ẹ̀dá",
+        "example": "Gbogbo ẹ̀dá - All human beings",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "the name of disease",
+        "tone_marks": "ẹ̀dà",
+        "example": "Ẹ̀dà arun - Name of a disease",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "agba",
+    "homonyms": [
+      {
+        "meaning": "elder",
+        "tone_marks": "àgbà",
+        "example": "Àgbà ilú - Town elder",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "drum",
+        "tone_marks": "àgbá",
+        "example": "Àgbá ń kọ - The drum is sounding",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "rope",
+        "tone_marks": "agba",
+        "example": "Agba gigun - Long rope",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ana",
+    "homonyms": [
+      {
+        "meaning": "yesterday",
+        "tone_marks": "àná",
+        "example": "Àná ló dé - He arrived yesterday",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "in-law",
+        "tone_marks": "àna",
+        "example": "Àna mi - My in-law",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "apo",
+    "homonyms": [
+      {
+        "meaning": "hunter's bag",
+        "tone_marks": "apó",
+        "example": "Apó ọdẹ - Hunter's bag",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "pocket",
+        "tone_marks": "àpò",
+        "example": "Àpò sọkòtò - Trouser pocket",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "igba",
+    "homonyms": [
+      {
+        "meaning": "two hundred",
+        "tone_marks": "igba",
+        "example": "Igba ni iye rẹ̀ - It is two hundred in number",
+        "part_of_speech": "numeral"
+      },
+      {
+        "meaning": "time",
+        "tone_marks": "ìgbà",
+        "example": "Gbogbo ìgbà - All the time",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "locust beans tree",
+        "tone_marks": "ìgbá",
+        "example": "Ìgbá irú - Locust beans tree",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "pe",
+    "homonyms": [
+      {
+        "meaning": "complete",
+        "tone_marks": "pé",
+        "example": "Ó pé - It is complete",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "to come together",
+        "tone_marks": "pé",
+        "example": "Ẹ pé - Come together",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "call",
+        "tone_marks": "pè",
+        "example": "Pè mí - Call me",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "ate",
+    "homonyms": [
+      {
+        "meaning": "collection of something",
+        "tone_marks": "àtẹ",
+        "example": "Àtẹ owó - Collection of money",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "food without salt",
+        "tone_marks": "àtẹ́",
+        "example": "Ounje àtẹ́ - Food without salt",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "aba",
+    "homonyms": [
+      {
+        "meaning": "suggestion",
+        "tone_marks": "àbá",
+        "example": "Àbá rẹ̀ dára - Your suggestion is good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "the name of an area in Ibadan",
+        "tone_marks": "àbá",
+        "example": "Àbá ló wà - It is in Abá",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "village",
+        "tone_marks": "abá",
+        "example": "Abá kéré - Small village",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "gun",
+    "homonyms": [
+      {
+        "meaning": "tall",
+        "tone_marks": "gùn",
+        "example": "Ó gùn - He is tall",
+        "part_of_speech": "adjective"
+      },
+      {
+        "meaning": "to climb something",
+        "tone_marks": "gùn",
+        "example": "Gùn orí igi - Climb the tree",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "grind/pound",
+        "tone_marks": "gún",
+        "example": "Gún iyán - Pound yam",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "be",
+    "homonyms": [
+      {
+        "meaning": "beg",
+        "tone_marks": "bẹ̀",
+        "example": "Bẹ̀ ẹ - Beg you",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "to peel something",
+        "tone_marks": "bẹ",
+        "example": "Bẹ ògèdè - Peel banana",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "akoko",
+    "homonyms": [
+      {
+        "meaning": "time",
+        "tone_marks": "àkókò",
+        "example": "Àkókò yìí - This time",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "the name of town in Ondo",
+        "tone_marks": "àkókó",
+        "example": "Àkókó ló wà - It is in Akoko",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "obe",
+    "homonyms": [
+      {
+        "meaning": "knife",
+        "tone_marks": "ọ̀bẹ",
+        "example": "Ọ̀bẹ gigun - Long knife",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "soup",
+        "tone_marks": "ọbẹ̀",
+        "example": "Ọbẹ̀ ẹfọ́ - Vegetable soup",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ilu",
+    "homonyms": [
+      {
+        "meaning": "town",
+        "tone_marks": "ìlú",
+        "example": "Ìlú ńlá - Big town",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "drum",
+        "tone_marks": "ìlù",
+        "example": "Ìlù ń kọ - The drum is sounding",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ko",
+    "homonyms": [
+      {
+        "meaning": "write",
+        "tone_marks": "kọ",
+        "example": "Kọ ìwé - Write book",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "learn",
+        "tone_marks": "kọ́",
+        "example": "Kọ́ ẹkọ́ - Learn lesson",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "against",
+        "tone_marks": "kọ̀",
+        "example": "Ó kọ̀ sí i - He is against it",
+        "part_of_speech": "preposition"
+      }
+    ]
+  },
+  {
+    "word": "mo",
+    "homonyms": [
+      {
+        "meaning": "know",
+        "tone_marks": "mọ̀",
+        "example": "Mo mọ̀ ọ - I know you",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "clean",
+        "tone_marks": "mọ́",
+        "example": "Mọ́ ilé - Clean the house",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "build",
+        "tone_marks": "mọ",
+        "example": "Mọ ilé - Build house",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "pon",
+    "homonyms": [
+      {
+        "meaning": "ripe",
+        "tone_marks": "pọ́n",
+        "example": "Ọsẹ pọ́n - The fruit is ripe",
+        "part_of_speech": "adjective"
+      },
+      {
+        "meaning": "back",
+        "tone_marks": "pọ̀n",
+        "example": "Pọ̀n sẹ́yìn - Turn back",
+        "part_of_speech": "noun/verb"
+      },
+      {
+        "meaning": "fetch",
+        "tone_marks": "pọn",
+        "example": "Pọn omi - Fetch water",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+
+ 
+  {
+    "word": "ire",
+    "homonyms": [
+      {
+        "meaning": "goodness, blessing",
+        "tone_marks": "iré",
+        "example": "Iré l'ọba ń wá - The king seeks goodness",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "to reject, to refuse",
+        "tone_marks": "irẹ̀",
+        "example": "Ó irẹ̀ si i - He refused it",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "to spin (cotton)",
+        "tone_marks": "ìrẹ",
+        "example": "Ó ń rẹ owu - She is spinning cotton",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "oko",
+    "homonyms": [
+      {
+        "meaning": "husband",
+        "tone_marks": "ọkọ",
+        "example": "Ọkọ mi dára - My husband is handsome",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "farm",
+        "tone_marks": "oko",
+        "example": "Mo lọ sí oko - I went to the farm",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "vehicle",
+        "tone_marks": "ọkọ̀",
+        "example": "Ọkọ̀ náà kúrò - The vehicle left",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "spear",
+        "tone_marks": "òkò",
+        "example": "Ó gbé òkò - He carried a spear",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "owo",
+    "homonyms": [
+      {
+        "meaning": "money",
+        "tone_marks": "owó",
+        "example": "Owó pọ̀ - There's plenty of money",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "hand",
+        "tone_marks": "ọwọ́",
+        "example": "Ọwọ́ rẹ̀ dídùn - His hand is painful",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "to be soft/tender",
+        "tone_marks": "òwò",
+        "example": "Igi náà òwò - The wood is soft",
+        "part_of_speech": "adjective"
+      }
+    ]
+  },
+  {
+    "word": "iba",
+    "homonyms": [
+      {
+        "meaning": "praise",
+        "tone_marks": "ìbà",
+        "example": "Mo ń bà ọ - I praise you",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "the title of Kish's king",
+        "tone_marks": "ìbà",
+        "example": "Ìbà ni ọba Kish - Ìbà is the king of Kish",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "malaria",
+        "tone_marks": "ibà",
+        "example": "Ibà ń pa á - Malaria is killing him",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "the name of town in Osun state",
+        "tone_marks": "ibà",
+        "example": "Ibà ló wà - It is in Ibà",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "keke",
+    "homonyms": [
+      {
+        "meaning": "bicycle",
+        "tone_marks": "kẹ̀kẹ́",
+        "example": "Kẹ̀kẹ́ mi dára - My bicycle is good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "a kind of tribal mark",
+        "tone_marks": "kẹ́kẹ́",
+        "example": "Kẹ́kẹ́ l'órí rẹ̀ - He has tribal marks on his face",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "aremo",
+    "homonyms": [
+      {
+        "meaning": "heir",
+        "tone_marks": "àrẹ̀mọ̀",
+        "example": "Àrẹ̀mọ̀ ọba - King's heir",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "the name of a place in Ibadan",
+        "tone_marks": "arẹmọ",
+        "example": "Arẹmọ ló wà - It is in Arẹmọ",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "emu",
+    "homonyms": [
+      {
+        "meaning": "palmwine",
+        "tone_marks": "ẹmu",
+        "example": "Ẹmu tó - Sweet palmwine",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "plyer",
+        "tone_marks": "ẹmu",
+        "example": "Ẹmu ìlù - Drum plyer",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "the part in yam that is not suitable for eating",
+        "tone_marks": "ẹ̀mù",
+        "example": "Ẹ̀mù isu - Yam waste part",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "aran",
+    "homonyms": [
+      {
+        "meaning": "velvet: name of a cloth",
+        "tone_marks": "àrán",
+        "example": "Àrán dídára - Beautiful velvet",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of a town in Kwara State",
+        "tone_marks": "àrán",
+        "example": "Àrán ló wà - It is in Aran",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "earthworm",
+        "tone_marks": "aràn",
+        "example": "Aràn ń ra ilẹ̀ - Earthworm crawls in the ground",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "titi",
+    "homonyms": [
+      {
+        "meaning": "road",
+        "tone_marks": "títì",
+        "example": "Títì gigun - Long road",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of a person",
+        "tone_marks": "títí",
+        "example": "Títí dára - Títí is beautiful",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ara",
+    "homonyms": [
+      {
+        "meaning": "wonder",
+        "tone_marks": "àrà",
+        "example": "Àrà púpọ̀ - Many wonders",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "thunder",
+        "tone_marks": "àrá",
+        "example": "Àrá ń kọ - Thunder is sounding",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "body",
+        "tone_marks": "ara",
+        "example": "Ara mi dídùn - My body is painful",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "eji",
+    "homonyms": [
+      {
+        "meaning": "gap-tooth",
+        "tone_marks": "èjí",
+        "example": "Èjí l'ẹnu rẹ̀ - He has gap-tooth",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "rain",
+        "tone_marks": "eji",
+        "example": "Eji ń rọ̀ - Rain is falling",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "two",
+        "tone_marks": "èjì",
+        "example": "Èjì ni iye rẹ̀ - It is two in number",
+        "part_of_speech": "numeral"
+      }
+    ]
+  },
+  {
+    "word": "yo",
+    "homonyms": [
+      {
+        "meaning": "delight",
+        "tone_marks": "yọ̀",
+        "example": "Ó yọ̀ mí - It delights me",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "dissolve",
+        "tone_marks": "yọ́",
+        "example": "Ó yọ́ nínú omi - It dissolves in water",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "remove",
+        "tone_marks": "yọ",
+        "example": "Yọ sílẹ̀ - Remove it",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "eta",
+    "homonyms": [
+      {
+        "meaning": "triplet",
+        "tone_marks": "ẹ̀ta",
+        "example": "Ẹ̀ta ọmọ - Triplet children",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "bush dog",
+        "tone_marks": "ẹtà",
+        "example": "Ẹtà ń gbọ́ - Bush dog is barking",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "three",
+        "tone_marks": "ẹ̀ta",
+        "example": "Ẹ̀ta ni iye rẹ̀ - It is three in number",
+        "part_of_speech": "numeral"
+      }
+    ]
+  },
+  {
+    "word": "le",
+    "homonyms": [
+      {
+        "meaning": "pursue",
+        "tone_marks": "lé",
+        "example": "Lé e - Pursue him",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "hard",
+        "tone_marks": "le",
+        "example": "Igi náà le - The wood is hard",
+        "part_of_speech": "adjective"
+      }
+    ]
+  },
+  {
+    "word": "iwo",
+    "homonyms": [
+      {
+        "meaning": "a town in Osun state",
+        "tone_marks": "ìwó",
+        "example": "Ìwó ló wà - It is in Iwo",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "horn",
+        "tone_marks": "ìwo",
+        "example": "Ìwo màlúù - Cow horn",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "tan",
+    "homonyms": [
+      {
+        "meaning": "finish",
+        "tone_marks": "tán",
+        "example": "Ó tán - It is finished",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "deceive",
+        "tone_marks": "tàn",
+        "example": "Ó tàn mí - He deceived me",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "relate",
+        "tone_marks": "tan",
+        "example": "Tan ìtàn - Relate story",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "ogbe",
+    "homonyms": [
+      {
+        "meaning": "an area in Oyo",
+        "tone_marks": "ọgbẹ̀",
+        "example": "Ọgbẹ̀ ló wà - It is in Ogbe",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "injury",
+        "tone_marks": "ọgbẹ́",
+        "example": "Ọgbẹ́ pọ̀ sí i - He has many injuries",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "oluwa",
+    "homonyms": [
+      {
+        "meaning": "God",
+        "tone_marks": "olúwa",
+        "example": "Olúwa ni Olùdá - God is the Creator",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "the subject of the sentence",
+        "tone_marks": "olùwà",
+        "example": "Olùwà ọ̀rọ̀ - Subject of the sentence",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "the searcher / finder",
+        "tone_marks": "olùwá",
+        "example": "Olùwá ohun tí a pàdánù - Finder of lost things",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ose",
+    "homonyms": [
+      {
+        "meaning": "week",
+        "tone_marks": "ọ̀sẹ̀",
+        "example": "Ọ̀sẹ̀ kan - One week",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "soap",
+        "tone_marks": "ọṣẹ",
+        "example": "Ọṣẹ ṣe pẹlẹbẹ - Scented soap",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "iwe",
+    "homonyms": [
+      {
+        "meaning": "book",
+        "tone_marks": "ìwé",
+        "example": "Ìwé kíkà - Reading book",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "gizzard",
+        "tone_marks": "iwe",
+        "example": "Iwe adìẹ - Chicken gizzard",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ododo",
+    "homonyms": [
+      {
+        "meaning": "flower",
+        "tone_marks": "òdòdó",
+        "example": "Òdòdó dídára - Beautiful flower",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "truth",
+        "tone_marks": "òdodo",
+        "example": "Òdodo ni - It is truth",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "eko",
+    "homonyms": [
+      {
+        "meaning": "education",
+        "tone_marks": "ẹ̀kọ́",
+        "example": "Ẹ̀kọ́ gíga - Higher education",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "pap",
+        "tone_marks": "ẹ̀kọ",
+        "example": "Ẹ̀kọ ọka - Corn pap",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "oko",
+    "homonyms": [
+      {
+        "meaning": "husband",
+        "tone_marks": "ọkọ",
+        "example": "Ọkọ mi dára - My husband is good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "motor",
+        "tone_marks": "ọkọ̀",
+        "example": "Ọkọ̀ ayọ́kẹ́lẹ́ - Private vehicle",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "hoe",
+        "tone_marks": "ọkọ́",
+        "example": "Ọkọ́ ilẹ̀ - Farming hoe",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "farm",
+        "tone_marks": "oko",
+        "example": "Mo lọ sí oko - I went to farm",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "town",
+        "tone_marks": "òkò",
+        "example": "Òkò ńlá - Big town",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "penis",
+        "tone_marks": "okó",
+        "example": "Okó ọkùnrin - Male penis",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "oruko",
+    "homonyms": [
+      {
+        "meaning": "name",
+        "tone_marks": "orúkọ",
+        "example": "Orúkọ mi ni Bola - My name is Bola",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "buck - male goat",
+        "tone_marks": "òrúkọ",
+        "example": "Òrúkọ ewúrẹ́ - Male goat",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "bata",
+    "homonyms": [
+      {
+        "meaning": "footwear",
+        "tone_marks": "bàtà",
+        "example": "Bàtà tuntun - New footwear",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "Sango drum",
+        "tone_marks": "bàtá",
+        "example": "Bàtá Ṣango - Sango's drum",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "egba",
+    "homonyms": [
+      {
+        "meaning": "the name of a town",
+        "tone_marks": "Ẹ̀gbá",
+        "example": "Ẹ̀gbá ló wà - It is in Egba",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "cane",
+        "tone_marks": "Ẹgba",
+        "example": "Ẹgba igi - Wooden cane",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "jewelry",
+        "tone_marks": "Ẹ̀gbà",
+        "example": "Ẹ̀gbà wúrà - Gold jewelry",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ifa",
+    "homonyms": [
+      {
+        "meaning": "oracle",
+        "tone_marks": "ifá",
+        "example": "Ifá l'ó wípẹ́ - Ifá oracle said",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "inordinate gain",
+        "tone_marks": "ìfà",
+        "example": "Ìfà kò dára - Inordinate gain is not good",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "eye",
+    "homonyms": [
+      {
+        "meaning": "bird",
+        "tone_marks": "ẹyẹ",
+        "example": "Ẹyẹ ń fò - Bird is flying",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "celebration",
+        "tone_marks": "ẹ̀yẹ",
+        "example": "Ẹ̀yẹ ọjọ́ ìbí - Birthday celebration",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ore",
+    "homonyms": [
+      {
+        "meaning": "friend",
+        "tone_marks": "ọ̀rẹ́",
+        "example": "Ọ̀rẹ́ mi dára - My friend is good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "charity",
+        "tone_marks": "ọrẹ",
+        "example": "Ọrẹ kò sí - There's no charity",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of a town in Ondo State",
+        "tone_marks": "ọ̀rẹ̀",
+        "example": "Ọ̀rẹ̀ ló wà - It is in Ore",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ite",
+    "homonyms": [
+      {
+        "meaning": "throne",
+        "tone_marks": "ìtẹ́",
+        "example": "Ìtẹ́ ọba - King's throne",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "cemetery",
+        "tone_marks": "itẹ́",
+        "example": "Itẹ́ ilẹ̀ òkú - Cemetery",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ete",
+    "homonyms": [
+      {
+        "meaning": "lips",
+        "tone_marks": "ètè",
+        "example": "Ètè pupa - Red lips",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "pretence",
+        "tone_marks": "ète",
+        "example": "Ète kò dára - Pretence is not good",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "otun",
+    "homonyms": [
+      {
+        "meaning": "new",
+        "tone_marks": "ọ̀tun",
+        "example": "Ohun ọ̀tun - New thing",
+        "part_of_speech": "adjective"
+      },
+      {
+        "meaning": "right side",
+        "tone_marks": "ọ̀tún",
+        "example": "Ọ̀tún ló wà - It is on the right side",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "olori",
+    "homonyms": [
+      {
+        "meaning": "leader",
+        "tone_marks": "olórí",
+        "example": "Olórí ẹgbẹ́ - Group leader",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "queen",
+        "tone_marks": "olorì",
+        "example": "Olorì ilú - Town queen",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "the name of a village in Oyo town",
+        "tone_marks": "olórì",
+        "example": "Olórì ló wà - It is in Olórì",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "aga",
+    "homonyms": [
+      {
+        "meaning": "chair",
+        "tone_marks": "àga",
+        "example": "Àga ọba - King's chair",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "ladder",
+        "tone_marks": "agà",
+        "example": "Agà gíga - Tall ladder",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "egbe",
+    "homonyms": [
+      {
+        "meaning": "group",
+        "tone_marks": "Ẹ̀gbẹ́",
+        "example": "Ẹ̀gbẹ́ akọrin - Choir group",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "side",
+        "tone_marks": "Ẹ̀gbẹ́",
+        "example": "Ẹ̀gbẹ́ òsì - Left side",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of disease (Prolonged gonorrhoeal)",
+        "tone_marks": "Ẹ̀gbẹ",
+        "example": "Ẹ̀gbẹ kò dára - The disease is not good",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "agbada",
+    "homonyms": [
+      {
+        "meaning": "frying pot",
+        "tone_marks": "agbada",
+        "example": "Agbada didẹ - Strong frying pot",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "flowing wide-sleeved robe",
+        "tone_marks": "agbádá",
+        "example": "Agbádá alárìnbó - Embroidered agbada",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ekun",
+    "homonyms": [
+      {
+        "meaning": "crying",
+        "tone_marks": "ẹkún",
+        "example": "Ẹkún ọmọ - Child's crying",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "regional",
+        "tone_marks": "ẹkùn",
+        "example": "Ẹkùn Yorùbá - Yoruba region",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "leopard",
+        "tone_marks": "ẹkùn",
+        "example": "Ẹkùn ń gbóná - Leopard is angry",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "complete",
+        "tone_marks": "ẹ̀kún",
+        "example": "Ó ẹ̀kún - It is complete",
+        "part_of_speech": "adjective"
+      }
+    ]
+  },
+  {
+    "word": "ina",
+    "homonyms": [
+      {
+        "meaning": "fire",
+        "tone_marks": "iná",
+        "example": "Iná ń jó - Fire is burning",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "cashew nut",
+        "tone_marks": "ìná",
+        "example": "Ìná dùn - Cashew nut is sweet",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ikoko",
+    "homonyms": [
+      {
+        "meaning": "pot",
+        "tone_marks": "ìkòkò",
+        "example": "Ìkòkò isu - Yam pot",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "new born",
+        "tone_marks": "ìkókó",
+        "example": "Ìkókó ọmọ - New born child",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "awo",
+    "homonyms": [
+      {
+        "meaning": "colour",
+        "tone_marks": "àwọ̀",
+        "example": "Àwọ̀ pupa - Red colour",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "skin",
+        "tone_marks": "awọ",
+        "example": "Awọ dúdú - Black skin",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "guinea fowl",
+        "tone_marks": "awó",
+        "example": "Awó ń fò - Guinea fowl is flying",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "initiator / herbalist",
+        "tone_marks": "awo",
+        "example": "Awo ilẹ̀ Yorùbá - Yoruba herbalist",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "plate",
+        "tone_marks": "awo",
+        "example": "Awo oníṣu - Yam plate",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "oro",
+    "homonyms": [
+      {
+        "meaning": "ritual",
+        "tone_marks": "orò",
+        "example": "Orò ń lọ - Ritual is going on",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "venom",
+        "tone_marks": "oró",
+        "example": "Oró ejò - Snake venom",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "bushmango",
+        "tone_marks": "òro",
+        "example": "Òro dùn - Bushmango is sweet",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "a town in Kwara State",
+        "tone_marks": "òró",
+        "example": "Òró ló wà - It is in Oro",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "word",
+        "tone_marks": "ọ̀rọ̀",
+        "example": "Ọ̀rọ̀ rẹ̀ tó - Your word is enough",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "wealth",
+        "tone_marks": "orọ̀",
+        "example": "Orọ̀ pọ̀ - Much wealth",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "iyan",
+    "homonyms": [
+      {
+        "meaning": "pounded yam",
+        "tone_marks": "iyán",
+        "example": "Iyán dídùn - Sweet pounded yam",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "argument",
+        "tone_marks": "iyàn",
+        "example": "Iyàn kò dára - Argument is not good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "starve",
+        "tone_marks": "ìyàn",
+        "example": "Ìyàn ń pa á - Starvation is killing him",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "igbo",
+    "homonyms": [
+      {
+        "meaning": "bush",
+        "tone_marks": "igbó",
+        "example": "Igbó gíga - Tall bush",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of tribe",
+        "tone_marks": "ìgbò",
+        "example": "Ìgbò ni èdè wọn - Igbo is their language",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "an ethnic in Nigeria",
+        "tone_marks": "ígbò",
+        "example": "Ígbò ló wà - He is Igbo",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "aso",
+    "homonyms": [
+      {
+        "meaning": "cloth",
+        "tone_marks": "aṣọ",
+        "example": "Aṣọ alárìnbó - Embroidered cloth",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "conflict",
+        "tone_marks": "aṣọ̀",
+        "example": "Aṣọ̀ kò dára - Conflict is not good",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ogun",
+    "homonyms": [
+      {
+        "meaning": "twenty",
+        "tone_marks": "ogún",
+        "example": "Ogún ni iye rẹ̀ - It is twenty in number",
+        "part_of_speech": "numeral"
+      },
+      {
+        "meaning": "inheritance",
+        "tone_marks": "ogún",
+        "example": "Ogún bàbá - Father's inheritance",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "god of iron",
+        "tone_marks": "ògún",
+        "example": "Ògún l'ọlóore - Ogun is the benefactor",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "war",
+        "tone_marks": "ogun",
+        "example": "Ogun pọ̀ - Many wars",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of a town",
+        "tone_marks": "ọ̀gùn",
+        "example": "Ọ̀gùn ló wà - It is in Ogun",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "eyin",
+    "homonyms": [
+      {
+        "meaning": "egg",
+        "tone_marks": "ẹyin",
+        "example": "Ẹyin adìẹ - Chicken egg",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "back",
+        "tone_marks": "ẹ̀yìn",
+        "example": "Ẹ̀yìn igi - Back of the tree",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "you",
+        "tone_marks": "ẹ̀yin",
+        "example": "Ẹ̀yin ló ṣe é - You did it",
+        "part_of_speech": "pronoun"
+      },
+      {
+        "meaning": "palm fruit",
+        "tone_marks": "ẹyìn",
+        "example": "Ẹyìn ọ̀pẹ́ - Palm fruit",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ise",
+    "homonyms": [
+      {
+        "meaning": "work",
+        "tone_marks": "iṣẹ́",
+        "example": "Iṣẹ́ pọ̀ - Much work",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "poverty",
+        "tone_marks": "ìṣẹ́",
+        "example": "Ìṣẹ́ kò dára - Poverty is not good",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "odo",
+    "homonyms": [
+      {
+        "meaning": "river",
+        "tone_marks": "odò",
+        "example": "Odò ń ṣàn - River is flowing",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "mortar",
+        "tone_marks": "odó",
+        "example": "Odó iyán - Yam mortar",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ila",
+    "homonyms": [
+      {
+        "meaning": "tribal mark",
+        "tone_marks": "ilà",
+        "example": "Ilà Yorùbá - Yoruba tribal mark",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of a town in Osun State",
+        "tone_marks": "ìlá",
+        "example": "Ìlá ló wà - It is in Ila",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "okro",
+        "tone_marks": "ilá",
+        "example": "Ilá tóbi - Big okro",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ilasa",
+    "homonyms": [
+      {
+        "meaning": "another name for gun",
+        "tone_marks": "ìlàṣà",
+        "example": "Ìlàṣà ọlọ́jà - Market gun",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "okro leaf",
+        "tone_marks": "ìlaṣa",
+        "example": "Ìlaṣa ilá - Okro leaf",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "owo",
+    "homonyms": [
+      {
+        "meaning": "hand",
+        "tone_marks": "ọwọ́",
+        "example": "Ọwọ́ rẹ̀ dídùn - His hand is painful",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "respect",
+        "tone_marks": "ọ̀wọ̀",
+        "example": "Ọ̀wọ̀ ọ̀dọ́ - Youth respect",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "broom",
+        "tone_marks": "ọwọ̀",
+        "example": "Ọwọ̀ ilé - House broom",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "oso",
+    "homonyms": [
+      {
+        "meaning": "adornment",
+        "tone_marks": "ọ̀ṣọ́",
+        "example": "Ọ̀ṣọ́ olókìkí - Famous adornment",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "trap for catching animal",
+        "tone_marks": "ọṣọ́",
+        "example": "Ọṣọ́ ẹran - Animal trap",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "baba",
+    "homonyms": [
+      {
+        "meaning": "father",
+        "tone_marks": "bàbá",
+        "example": "Bàbá mi dára - My father is good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "millet",
+        "tone_marks": "bàbà",
+        "example": "Bàbà àgbàdo - Corn millet",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "owu",
+    "homonyms": [
+      {
+        "meaning": "the name of a town",
+        "tone_marks": "òwú",
+        "example": "Òwú ló wà - It is in Owu",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "jealousy",
+        "tone_marks": "owú",
+        "example": "Owú ń pa á - Jealousy is killing him",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "silk",
+        "tone_marks": "òwú",
+        "example": "Òwú aṣọ - Silk cloth",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "omo",
+    "homonyms": [
+      {
+        "meaning": "child",
+        "tone_marks": "ọmọ",
+        "example": "Ọmọ mi dára - My child is good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of a tree",
+        "tone_marks": "ọ̀mọ̀",
+        "example": "Ọ̀mọ̀ igi - Name of a tree",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "oorun",
+    "homonyms": [
+      {
+        "meaning": "sun",
+        "tone_marks": "òòrùn",
+        "example": "Òòrùn ń rán - Sun is shining",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "smell",
+        "tone_marks": "òórùn",
+        "example": "Òórùn dára - Good smell",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "sleep",
+        "tone_marks": "oorun",
+        "example": "Oorun ń kan mí - Sleep is overcoming me",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "iko",
+    "homonyms": [
+      {
+        "meaning": "cough",
+        "tone_marks": "ikọ́",
+        "example": "Ikọ́ ń pa á - Cough is killing him",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "organization",
+        "tone_marks": "ikọ̀",
+        "example": "Ikọ̀ aládàáni - Anonymous organization",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ede",
+    "homonyms": [
+      {
+        "meaning": "town",
+        "tone_marks": "ẹdẹ",
+        "example": "Ẹdẹ ńlá - Big town",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "passage",
+        "tone_marks": "ẹ̀dẹ̀",
+        "example": "Ẹ̀dẹ̀ ilẹ̀ - Ground passage",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "deceitful",
+        "tone_marks": "ẹ̀dẹ",
+        "example": "Ọmọ ẹ̀dẹ - Deceitful child",
+        "part_of_speech": "adjective"
+      },
+      {
+        "meaning": "language",
+        "tone_marks": "èdè",
+        "example": "Èdè Yorùbá - Yoruba language",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "crayfish",
+        "tone_marks": "edé",
+        "example": "Edé tóbi - Big crayfish",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "aja",
+    "homonyms": [
+      {
+        "meaning": "dog",
+        "tone_marks": "ajá",
+        "example": "Ajá ń gbọ́ - Dog is barking",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "roof",
+        "tone_marks": "àjà",
+        "example": "Àjà ilé - House roof",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "oyan",
+    "homonyms": [
+      {
+        "meaning": "breast",
+        "tone_marks": "ọyàn",
+        "example": "Ọyàn obìnrin - Woman's breast",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "town",
+        "tone_marks": "ọ̀yán",
+        "example": "Ọ̀yán ló wà - It is in Oyan",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "aro",
+    "homonyms": [
+      {
+        "meaning": "disabled person",
+        "tone_marks": "arọ",
+        "example": "Arọ kò le rin - Disabled person cannot walk",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "catfish",
+        "tone_marks": "àrọ̀",
+        "example": "Àrọ̀ odò - River catfish",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "were",
+    "homonyms": [
+      {
+        "meaning": "madness",
+        "tone_marks": "wèrè",
+        "example": "Wèrè ń bẹ̀ mí - Madness is upon me",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "hurry",
+        "tone_marks": "wéré",
+        "example": "Wéré lọ - Go in hurry",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "osu",
+    "homonyms": [
+      {
+        "meaning": "month",
+        "tone_marks": "oṣù",
+        "example": "Oṣù kẹẹ̀ẹ́ - Which month?",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of a town",
+        "tone_marks": "òsú",
+        "example": "Òsú ló wà - It is in Osu",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ki",
+    "homonyms": [
+      {
+        "meaning": "greet",
+        "tone_marks": "kí",
+        "example": "Kí i - Greet him",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "praise",
+        "tone_marks": "kì",
+        "example": "Kì í - Praise him",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "ojiji",
+    "homonyms": [
+      {
+        "meaning": "shadow",
+        "tone_marks": "òjìjí",
+        "example": "Òjìjí igi - Tree shadow",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "suddenly",
+        "tone_marks": "òjijì",
+        "example": "Òjijì ló dé - He arrived suddenly",
+        "part_of_speech": "adverb"
+      }
+    ]
+  },
+  {
+    "word": "sonu",
+    "homonyms": [
+      {
+        "meaning": "lost",
+        "tone_marks": "sọnù",
+        "example": "Ó sọnù - He got lost",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "to remember something",
+        "tone_marks": "sọnú",
+        "example": "Sọnú ohun tó ṣẹlẹ̀ - Remember what happened",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "saki",
+    "homonyms": [
+      {
+        "meaning": "name of a town",
+        "tone_marks": "ṣakí",
+        "example": "Ṣakí ló wà - It is in Saki",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "beef tripe",
+        "tone_marks": "sàkì",
+        "example": "Sàkì ẹran - Beef tripe",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ku",
+    "homonyms": [
+      {
+        "meaning": "die",
+        "tone_marks": "kú",
+        "example": "Ó kú - He died",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "remain",
+        "tone_marks": "kù",
+        "example": "Kù sí i - Remain with him",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "la",
+    "homonyms": [
+      {
+        "meaning": "lick",
+        "tone_marks": "lá",
+        "example": "Lá òpóró - Lick candy",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "open",
+        "tone_marks": "là",
+        "example": "Là ilẹ̀kùn - Open the door",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "ya",
+    "homonyms": [
+      {
+        "meaning": "borrow",
+        "tone_marks": "yá",
+        "example": "Yá owó - Borrow money",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "draw, take picture",
+        "tone_marks": "yà",
+        "example": "Yà àwòrán - Draw picture",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "isin",
+    "homonyms": [
+      {
+        "meaning": "church service",
+        "tone_marks": "ìsìn",
+        "example": "Ìsìn ọjọ́ Sńdáyì - Sunday church service",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "small fish",
+        "tone_marks": "ìsín",
+        "example": "Ìsín odò - River small fish",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "wo",
+    "homonyms": [
+      {
+        "meaning": "look",
+        "tone_marks": "wò",
+        "example": "Wò ó - Look at it",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "collapse",
+        "tone_marks": "wó",
+        "example": "Ilé náà wó - The house collapsed",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "kun",
+    "homonyms": [
+      {
+        "meaning": "murmur",
+        "tone_marks": "kùn",
+        "example": "Kùn ọ̀rọ̀ - Murmur words",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "sufficient",
+        "tone_marks": "kún",
+        "example": "Ó kún - It is sufficient",
+        "part_of_speech": "adjective"
+      }
+    ]
+  },
+  {
+    "word": "da",
+    "homonyms": [
+      {
+        "meaning": "to pour something",
+        "tone_marks": "dà",
+        "example": "Dà omi - Pour water",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "to pieces something",
+        "tone_marks": "dá",
+        "example": "Dá igi - Cut wood to pieces",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "betray",
+        "tone_marks": "dà",
+        "example": "Ó dà mí - He betrayed me",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "create",
+        "tone_marks": "dá",
+        "example": "Dá ayé - Create world",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "so",
+    "homonyms": [
+      {
+        "meaning": "talk",
+        "tone_marks": "sọ",
+        "example": "Sọ ọ̀rọ̀ - Talk words",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "guard",
+        "tone_marks": "sọ́",
+        "example": "Sọ́ ilé - Guard house",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "te",
+    "homonyms": [
+      {
+        "meaning": "press",
+        "tone_marks": "tẹ̀",
+        "example": "Tẹ̀ bọ́tùnù - Press button",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "embarrass",
+        "tone_marks": "tẹ́",
+        "example": "Ó tẹ́ mí - He embarrassed me",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "na",
+    "homonyms": [
+      {
+        "meaning": "beat",
+        "tone_marks": "nà",
+        "example": "Nà ẹran - Beat animal",
+        "part_of_speech": "verb"
+      },
+      {
+        "meaning": "spend",
+        "tone_marks": "ná",
+        "example": "Ná owó - Spend money",
+        "part_of_speech": "verb"
+      }
+    ]
+  },
+  {
+    "word": "arun",
+    "homonyms": [
+      {
+        "meaning": "five",
+        "tone_marks": "àrún",
+        "example": "Àrún ni iye rẹ̀ - It is five in number",
+        "part_of_speech": "numeral"
+      },
+      {
+        "meaning": "disease",
+        "tone_marks": "àrùn",
+        "example": "Àrùn kò dára - Disease is not good",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ogidi",
+    "homonyms": [
+      {
+        "meaning": "original",
+        "tone_marks": "ògidì",
+        "example": "Ohun ògidì - Original thing",
+        "part_of_speech": "adjective"
+      },
+      {
+        "meaning": "the name of an area in Ilorin",
+        "tone_marks": "ogidi",
+        "example": "Ogidi ló wà - It is in Ogidi",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ora",
+    "homonyms": [
+      {
+        "meaning": "nylon",
+        "tone_marks": "ọ̀rá",
+        "example": "Ọ̀rá aṣọ - Nylon cloth",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "name of a town",
+        "tone_marks": "ọ̀rà",
+        "example": "Ọ̀rà ló wà - It is in Ora",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "mimo",
+    "homonyms": [
+      {
+        "meaning": "holy",
+        "tone_marks": "mímọ́",
+        "example": "Ọlọ́run mímọ́ - Holy God",
+        "part_of_speech": "adjective"
+      },
+      {
+        "meaning": "knowledge",
+        "tone_marks": "mímọ̀",
+        "example": "Mímọ̀ pọ̀ sí i - He has much knowledge",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "ota",
+    "homonyms": [
+      {
+        "meaning": "enemy",
+        "tone_marks": "ọ̀tá",
+        "example": "Ọ̀tá ń lé e - Enemy is pursuing him",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "bullet",
+        "tone_marks": "ọ̀ta",
+        "example": "Ọ̀ta ibọn - Gun bullet",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "agbara",
+    "homonyms": [
+      {
+        "meaning": "erosion",
+        "tone_marks": "àgbàrá",
+        "example": "Àgbàrá ilẹ̀ - Land erosion",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "power",
+        "tone_marks": "agbára",
+        "example": "Agbára Ọlọ́run - God's power",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "okuta",
+    "homonyms": [
+      {
+        "meaning": "stone",
+        "tone_marks": "òkúta",
+        "example": "Òkúta ńlá - Big stone",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "lack of sales",
+        "tone_marks": "òkùtà",
+        "example": "Òkùtà ọjà - Lack of market sales",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "iro",
+    "homonyms": [
+      {
+        "meaning": "lying",
+        "tone_marks": "irọ́",
+        "example": "Irọ́ kò dára - Lying is not good",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "mate",
+        "tone_marks": "irọ̀",
+        "example": "Irọ̀ ọkọ - Husband's mate",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "news",
+        "tone_marks": "ìró",
+        "example": "Ìró tuntun - New news",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "sound",
+        "tone_marks": "ìró",
+        "example": "Ìró ohun - Sound of voice",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "wrapper",
+        "tone_marks": "ìrò",
+        "example": "Ìrò aṣọ - Cloth wrapper",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "opolo",
+    "homonyms": [
+      {
+        "meaning": "brain",
+        "tone_marks": "ọpọlọ",
+        "example": "Ọpọlọ gíga - High brain capacity",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "frog",
+        "tone_marks": "ọ̀pọ̀lọ́",
+        "example": "Ọ̀pọ̀lọ́ odò - River frog",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "okun",
+    "homonyms": [
+      {
+        "meaning": "sea",
+        "tone_marks": "òkun",
+        "example": "Òkun pípọn - Deep sea",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "energy",
+        "tone_marks": "okun",
+        "example": "Okun pọ̀ sí i - He has much energy",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "rope",
+        "tone_marks": "okùn",
+        "example": "Okùn gigun - Long rope",
+        "part_of_speech": "noun"
+      }
+    ]
+  },
+  {
+    "word": "orun",
+    "homonyms": [
+      {
+        "meaning": "heaven",
+        "tone_marks": "ọ̀run",
+        "example": "Ọ̀run ọlọ́run - God's heaven",
+        "part_of_speech": "noun"
+      },
+      {
+        "meaning": "neck",
+        "tone_marks": "ọrùn",
+        "example": "Ọrùn dídùn - Painful neck",
+        "part_of_speech": "noun"
+      }
+    ]
+  }
+]
